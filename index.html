@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaWorld - Magazin Acvaristic</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f9fb;
+}
+
+header {
+    background: #0077b6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #023e8a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.category {
+    margin-bottom: 40px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+button {
+    background: #0096c7;
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0077b6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AquaWorld</h1>
+<p>Magazin online pentru acvaristică</p>
+</header>
+
+<nav>
+<a href="#dulce">Pești Apă Dulce</a>
+<a href="#sarata">Pești Apă Sărată</a>
+<a href="#plante">Plante Acvariu</a>
+<a href="#corali">Corali & Anemone</a>
+<a href="#accesorii">Accesorii</a>
+</nav>
+
+<div class="container">
+
+<div id="dulce" class="category">
+<h2>Pești Apă Dulce</h2>
+<div class="products">
+<div class="card">
+<img src="poze/guppy.jpg">
+<h3>Guppy</h3>
+<p>15 lei</p>
+<button>Adaugă în coș</button>
+</div>
+</div>
+</div>
+
+<div id="sarata" class="category">
+<h2>Pești Apă Sărată</h2>
+<div class="products">
+<div class="card">
+<img src="poze/clownfish.jpg">
+<h3>Clownfish</h3>
+<p>120 lei</p>
+<button>Adaugă în coș</button>
+</div>
+</div>
+</div>
+
+<div id="plante" class="category">
+<h2>Plante Acvariu</h2>
+<div class="products">
+<div class="card">
+<img src="poze/anubias.jpg">
+<h3>Anubias</h3>
+<p>35 lei</p>
+<button>Adaugă în coș</button>
+</div>
+</div>
+</div>
+
+<div id="corali" class="category">
+<h2>Corali Moi, Corali Tari & Anemone</h2>
+<div class="products">
+<div class="card">
+<img src="poze/coral.jpg">
+<h3>Coral Moale</h3>
+<p>200 lei</p>
+<button>Adaugă în coș</button>
+</div>
+</div>
+</div>
+
+<div id="accesorii" class="category">
+<h2>Accesorii & Acvarii</h2>
+<div class="products">
+<div class="card">
+<img src="poze/acvariu.jpg">
+<h3>Acvariu 100L</h3>
+<p>450 lei</p>
+<button>Adaugă în coș</button>
+</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
